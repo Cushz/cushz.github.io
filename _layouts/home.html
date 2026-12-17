@@ -46,7 +46,7 @@ layout: default
 
 <section class="box">
   <h2 class="bar">{{ t.section_writing }} <span>[{{ posts.size }}]</span></h2>
-  <ol class="index">
+  <ol class="index cards">
     {%- for post in posts %}
     {%- assign minutes = post.content | number_of_words | divided_by: 200 | at_least: 1 -%}
     {%- assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace -%}
