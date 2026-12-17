@@ -20,5 +20,5 @@ entries:
   - id: CVE-2026-118238
     product: "Tenda W18E v2.0 — firmware V16.01.0.20(4766)"
     desc: "Unauthenticated root command injection in the httpd web server. PoC and emulation harness published; walked through in detail in the router write-up below."
-    url: "https://github.com/Cushz/CVE-2026-118238"
+    url: "https://nvd.nist.gov/vuln/detail/CVE-2026-118238"
     year: 2026
