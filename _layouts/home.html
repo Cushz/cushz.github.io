@@ -8,7 +8,7 @@ layout: default
 
 {%- if content != empty %}
 <section class="box about">
-  <h1 class="bar">$ whoami</h1>
+  <h1 class="bar">{{ t.section_about }}</h1>
   <div class="box-body">
     <p class="handle">{{ site.author }} <span>aka</span> {{ site.author_handle }}</p>
     {{ content }}
