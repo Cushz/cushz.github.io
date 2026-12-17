@@ -6,7 +6,7 @@ az:
   name: Azərbaycanca
   short: AZ
   title: "Arif Abdullayev"
-  tagline: "Vulnerability researcher."
+  tagline: "Vulnerability researcher"
   description: "Arif Abdullayev (cushz) — vulnerability researcher. Reverse engineering desktop applications, kernel driver və firmware-lər üzrə araşdırmalar, yazılar və CVE-lər."
   skip: "Məzmuna keç"
   section_about: "Haqqımda"
@@ -27,7 +27,7 @@ en:
   name: English
   short: EN
   title: "Arif Abdullayev"
-  tagline: "Vulnerability researcher."
+  tagline: "Vulnerability researcher"
   description: "Arif Abdullayev (cushz) — vulnerability researcher. Reverse engineering desktop applications, kernel drivers and firmware to find vulnerabilities, plus write-ups and CVEs."
   skip: "Skip to content"
   section_about: "About"
