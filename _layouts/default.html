@@ -79,6 +79,14 @@
         link.click();
       });
     });
+
+    // When returning via the back button (incl. bfcache), drop focus so a
+    // card doesn't appear stuck in its active state.
+    window.addEventListener('pageshow', function () {
+      if (document.activeElement && document.activeElement.blur) {
+        document.activeElement.blur();
+      }
+    });
   </script>
 </body>
 </html>

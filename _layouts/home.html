@@ -19,7 +19,7 @@ layout: default
 <section class="box">
   <h2 class="bar">{{ t.section_cves }} <span>[{{ cves.size }}]</span></h2>
   {%- if cves.size > 0 %}
-  <ol class="index">
+  <ol class="index cards">
     {%- for cve in cves %}
     <li>
       <span class="index-no" aria-hidden="true">{{ cve.year }}</span>
