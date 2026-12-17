@@ -65,5 +65,20 @@
       <p>&copy; {{ site.time | date: '%Y' }} {{ site.author_handle }}</p>
     </footer>
   </div>
+
+  <script>
+    // Make each blog card fully clickable. The title's stretched ::after
+    // already handles mouse clicks in CSS; this is a belt-and-suspenders
+    // fallback that also ignores text selection and nested links.
+    document.querySelectorAll('.cards li').forEach(function (li) {
+      var link = li.querySelector('.index-title');
+      if (!link) return;
+      li.addEventListener('click', function (e) {
+        if (e.target.closest('a')) return;
+        if (window.getSelection && String(window.getSelection())) return;
+        link.click();
+      });
+    });
+  </script>
 </body>
 </html>
