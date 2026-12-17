@@ -18,14 +18,14 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Exploitation Diaries
+title: cushz
 lang: en          # default language; UI strings live in _data/i18n.yml
 author: Arif Abdullayev
 author_handle: cushz
 email: arifabdullayev2003@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Exploitation Diaries — write-ups on exploit development, reverse engineering
-  and Windows internals by Arif Abdullayev (cushz).
+  Arif Abdullayev (cushz) — vulnerability researcher. Reverse engineering
+  desktop applications, kernel drivers and firmware to find vulnerabilities.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://cushz.github.io" # the base hostname & protocol for your site
 github_username: Cushz
