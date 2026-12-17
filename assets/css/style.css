@@ -388,6 +388,45 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 
 .site-footer p { margin: 0; }
 
+/* ---------- motion (progressive enhancement) ---------- */
+
+/* Hidden only when JS is present; Motion animates them in. If JS is off,
+   these rules never apply, so everything stays visible. */
+.js .banner,
+.js .navbar,
+.js .box,
+.js .back,
+.js .index li { opacity: 0; }
+
+/* Thin crimson bar tracking scroll progress. */
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* If Motion fails to load, or the reader prefers reduced motion,
+   reveal everything and drop the scroll bar. */
+.motion-failed .banner,
+.motion-failed .navbar,
+.motion-failed .box,
+.motion-failed .back,
+.motion-failed .index li { opacity: 1 !important; transform: none !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .banner,
+  .js .navbar,
+  .js .box,
+  .js .back,
+  .js .index li { opacity: 1; }
+  .scroll-progress { display: none; }
+}
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 44rem) {

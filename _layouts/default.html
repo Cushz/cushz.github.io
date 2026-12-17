@@ -33,7 +33,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23111314'/><path d='M8 10l6 6-6 6' fill='none' stroke='%23b6bfc1' stroke-width='3'/><path d='M16 22h8' fill='none' stroke='%23a62c37' stroke-width='3'/></svg>">
+  <link rel="icon" href="data:,">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip-link" href="#main">{{ t.skip }}</a>
@@ -65,5 +66,54 @@
       <p>&copy; {{ site.time | date: '%Y' }} {{ site.author_handle }}</p>
     </footer>
   </div>
+
+  <script type="module">
+    (async () => {
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) return;
+
+      // If Motion can't load in time, reveal everything so nothing stays hidden.
+      const fallback = setTimeout(
+        () => document.documentElement.classList.add('motion-failed'), 1800);
+
+      try {
+        const { animate, inView, scroll } =
+          await import('https://cdn.jsdelivr.net/npm/motion@12/+esm');
+        clearTimeout(fallback);
+
+        const ease = [0.22, 1, 0.36, 1];
+
+        // Header entrance.
+        animate('.banner',
+          { opacity: [0, 1], y: [-14, 0] },
+          { duration: 0.5, easing: ease });
+        animate('.navbar',
+          { opacity: [0, 1] },
+          { duration: 0.5, delay: 0.12, easing: ease });
+
+        // Reveal each section / nav link as it scrolls into view.
+        inView('.box, .back', (el) => {
+          animate(el,
+            { opacity: [0, 1], y: [22, 0] },
+            { duration: 0.6, easing: ease });
+        }, { margin: '0px 0px -12% 0px' });
+
+        // Stagger the list items inside a revealed index.
+        inView('.index', (list) => {
+          animate(list.querySelectorAll('li'),
+            { opacity: [0, 1], y: [12, 0] },
+            { duration: 0.45, delay: (i) => i * 0.06, easing: ease });
+        }, { margin: '0px 0px -8% 0px' });
+
+        // Thin crimson scroll-progress bar.
+        const bar = document.createElement('div');
+        bar.className = 'scroll-progress';
+        document.body.appendChild(bar);
+        scroll((progress) => { bar.style.transform = `scaleX(${progress})`; });
+      } catch (e) {
+        document.documentElement.classList.add('motion-failed');
+      }
+    })();
+  </script>
 </body>
 </html>
