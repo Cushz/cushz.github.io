@@ -4,17 +4,46 @@ layout: default
 {%- assign lang = page.lang | default: site.lang -%}
 {%- assign t = site.data.i18n[lang] -%}
 {%- assign posts = site.posts | where: "lang", lang -%}
+{%- assign cves = site.data.cves.entries -%}
 {%- assign hex = "0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f" | split: "," -%}
 
 {%- if content != empty %}
 <section class="box about">
   <h1 class="bar">{{ t.section_about }}</h1>
   <div class="box-body">
-    <p class="handle">{{ site.author }} <span>aka</span> {{ site.author_handle }}</p>
+    <p class="handle">{{ site.author }} <span>/ {{ site.author_handle }}</span></p>
     {{ content }}
   </div>
 </section>
 {%- endif %}
+
+<section class="box">
+  <h2 class="bar">{{ t.section_cves }} <span>[{{ cves.size }}]</span></h2>
+  {%- if cves.size > 0 %}
+  <ol class="index">
+    {%- for cve in cves %}
+    <li>
+      <span class="index-no" aria-hidden="true">{{ cve.year }}</span>
+      <div>
+        {%- if cve.url %}
+        <a class="index-title" href="{{ cve.url }}" rel="noopener">{{ cve.id }}</a>
+        {%- else %}
+        <span class="index-title">{{ cve.id }}</span>
+        {%- endif %}
+        {%- if cve.product %}
+        <p class="meta">{{ cve.product }}</p>
+        {%- endif %}
+        {%- if cve.desc %}
+        <p class="index-desc">{{ cve.desc }}</p>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+  {%- else %}
+  <div class="box-body"><p class="empty-note">{{ t.cve_soon }}</p></div>
+  {%- endif %}
+</section>
 
 <section class="box">
   <h2 class="bar">{{ t.section_writing }} <span>[{{ posts.size }}]</span></h2>

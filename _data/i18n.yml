@@ -5,12 +5,14 @@
 az:
   name: Azərbaycanca
   short: AZ
-  title: "Exploitation günlükləri"
-  tagline: "Exploit development, reverse engineering və Windows internals haqqında yazılar."
-  description: "Exploitation Diaries — Arif Abdullayev (cushz) tərəfindən exploit development, reverse engineering və Windows internals haqqında texniki yazılar."
+  title: "Arif Abdullayev"
+  tagline: "Vulnerability researcher · reverse engineer · exploit development."
+  description: "Arif Abdullayev (cushz) — vulnerability researcher və reverse engineer. Exploit development, binary exploitation və Windows internals üzrə araşdırmalar, yazılar və CVE-lər."
   skip: "Məzmuna keç"
   section_about: "Haqqımda"
-  section_writing: "Portfolio"
+  section_cves: "CVE-lər"
+  cve_soon: "Tezliklə əlavə olunacaq."
+  section_writing: "Yazılar"
   no_posts: "Hələ yazı yoxdur."
   elsewhere: "Digər səhifələr"
   not_found: "Səhifə tapılmadı."
@@ -24,12 +26,14 @@ az:
 en:
   name: English
   short: EN
-  title: "Exploitation Diaries"
-  tagline: "Exploit development, reverse engineering and Windows internals."
-  description: "Exploitation Diaries — write-ups on exploit development, reverse engineering and Windows internals by Arif Abdullayev (cushz)."
+  title: "Arif Abdullayev"
+  tagline: "Vulnerability researcher · reverse engineer · exploit development."
+  description: "Arif Abdullayev (cushz) — vulnerability researcher and reverse engineer. Research, write-ups and CVEs on exploit development, binary exploitation and Windows internals."
   skip: "Skip to content"
   section_about: "About"
-  section_writing: "Portfolio"
+  section_cves: "CVEs"
+  cve_soon: "To be added soon."
+  section_writing: "Writing"
   no_posts: "No posts yet."
   elsewhere: "Elsewhere"
   not_found: "Page not found."

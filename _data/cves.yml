@@ -1,0 +1,19 @@
+# CVEs credited to you. Add one entry per CVE under `entries:` and they
+# render on the home page under the CVEs section (listed in file order —
+# put the newest first).
+#
+# Each entry:
+#   id:      the CVE identifier, e.g. CVE-2025-12345   (required)
+#   product: affected vendor/product and version        (optional)
+#   desc:    one short line on the bug / impact          (optional)
+#   url:     link to the advisory / NVD record           (optional)
+#   year:    year, shown in the left column              (optional)
+#
+# Example (delete and replace with your real CVEs):
+#   - id: CVE-2025-12345
+#     product: "Acme Router RT-100 firmware 1.0.3"
+#     desc: "Unauthenticated command injection in the web UI leading to RCE."
+#     url: "https://nvd.nist.gov/vuln/detail/CVE-2025-12345"
+#     year: 2025
+
+entries: []
