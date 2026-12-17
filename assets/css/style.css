@@ -1,10 +1,10 @@
 /* ------------------------------------------------------------------
    Arif Abdullayev — portfolio
-   Brutalist: pure black, stark white rules, monospace throughout,
-   hard-edged boxes with offset shadows, uppercase labels. No gradients,
-   no rounded corners, no glow. One electric accent, used sparingly.
-   The only animation is the banner cursor, and it stops for people who
-   ask for reduced motion.
+   Minimalist brutalism: pure black and white, no accent colour. Stark
+   white rules, monospace throughout, hard-edged boxes, uppercase labels.
+   Hierarchy comes from contrast, weight and greys — never from hue. No
+   gradients, no rounded corners, no glow. The only animation is the
+   banner cursor, and it stops for people who ask for reduced motion.
    ------------------------------------------------------------------ */
 
 :root {
@@ -16,18 +16,19 @@
   --line-dim:#2b2b2b;  /* internal separators              */
 
   --text:    #e6e6e6;  /* prose                            */
-  --bright:  #ffffff;  /* headings, strong                 */
-  --muted:   #8a8a8a;  /* meta, small print                */
-  --accent:  #c9f31d;  /* electric lime: links, numbers    */
+  --bright:  #ffffff;  /* headings, strong, links          */
+  --dim:     #b0b0b0;  /* secondary text, numbers          */
+  --muted:   #7d7d7d;  /* meta, small print                */
+  --accent:  #ffffff;  /* no hue: emphasis is just white   */
   --accent-ink: #000000;
 
-  /* syntax — restrained, black-friendly */
-  --sx-comment: #6f6f6f;
-  --sx-keyword: #c9f31d;
-  --sx-string:  #9ecb6e;
-  --sx-number:  #d6a2ff;
-  --sx-func:    #7fd4ff;
-  --sx-type:    #ffd400;
+  /* syntax — monochrome greys only, no colour */
+  --sx-comment: #6b6b6b;
+  --sx-keyword: #ffffff;
+  --sx-string:  #b4b4b4;
+  --sx-number:  #d0d0d0;
+  --sx-func:    #ffffff;
+  --sx-type:    #d0d0d0;
 
   /* IBM Plex Mono covers the full Azerbaijani alphabet (Ə ə Ğ ğ I ı İ Ş ş …) */
   --mono:    "IBM Plex Mono", ui-monospace, Consolas, monospace;
@@ -154,7 +155,7 @@ main { padding: 1.75rem 1.75rem 0.5rem; }
   color: var(--bright);
 }
 
-.bar span { color: var(--accent); font-weight: 700; }
+.bar span { color: var(--muted); font-weight: 400; }
 
 .box-body { padding: 1.4rem 1.4rem 1.5rem; }
 
@@ -170,7 +171,7 @@ main { padding: 1.75rem 1.75rem 0.5rem; }
   color: var(--bright);
 }
 
-.handle span { color: var(--accent); font-weight: 700; }
+.handle span { color: var(--muted); font-weight: 400; }
 
 .about p { margin: 0 0 0.9rem; }
 .about p:last-child { margin-bottom: 0; }
@@ -202,7 +203,7 @@ main { padding: 1.75rem 1.75rem 0.5rem; }
   font-size: 0.95rem;
   font-weight: 700;
   line-height: 1.6rem;
-  color: var(--accent);
+  color: var(--dim);
 }
 
 .index-title {
@@ -263,7 +264,7 @@ main { padding: 1.75rem 1.75rem 0.5rem; }
 .content p, .content ul, .content ol { margin: 0 0 1.2rem; }
 .content ul, .content ol { padding-left: 1.4rem; }
 .content li { margin-bottom: 0.4rem; }
-.content li::marker { color: var(--accent); }
+.content li::marker { color: var(--muted); }
 
 .content strong { color: var(--bright); }
 .content a { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
@@ -284,7 +285,7 @@ main { padding: 1.75rem 1.75rem 0.5rem; }
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .content blockquote p:last-child { margin-bottom: 0; }
@@ -350,7 +351,7 @@ div.highlighter-rouge::before {
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: var(--accent);
+  color: var(--muted);
 }
 
 .highlight { margin: 0; }
