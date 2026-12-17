@@ -9,27 +9,34 @@
    ------------------------------------------------------------------ */
 
 :root {
-  --page:    #111314;  /* near-black ground               */
-  --box:     #111314;  /* boxes share the ground; borders carry */
-  --bar:     #181a1b;  /* section bars, code/quote headers */
-  --code-bg: #0c0d0e;
-  --line:    #b6bfc1;  /* structural borders: silver-grey  */
-  --line-dim:#2e3335;  /* internal separators              */
+  /* Only three colours exist on this site. Everything below is one of
+     them — no derived greys, no tints. Hierarchy comes from the crimson
+     accent, weight, size, uppercase and the silver rules. */
+  --black:   #111314;  /* near-black ground               */
+  --silver:  #b6bfc1;  /* text, headings, every border     */
+  --crimson: #a62c37;  /* the single accent                */
 
-  --text:    #b6bfc1;  /* prose: silver-grey               */
-  --bright:  #e4e8e9;  /* headings, strong, links          */
-  --dim:     #8a9294;  /* secondary text                   */
-  --muted:   #6c7375;  /* meta, small print                */
-  --accent:  #a62c37;  /* crimson: the single accent       */
-  --accent-ink: #eef1f1;
+  --page:    var(--black);
+  --box:     var(--black);
+  --bar:     var(--black);   /* bars sit on the ground, split by borders */
+  --code-bg: var(--black);
+  --line:    var(--silver);  /* all structural borders   */
+  --line-dim:var(--silver);  /* internal separators too  */
 
-  /* syntax — mostly silver greys, crimson for keywords */
-  --sx-comment: #677072;
-  --sx-keyword: #c25962;
-  --sx-string:  #9aa3a5;
-  --sx-number:  #c6cccd;
-  --sx-func:    #e4e8e9;
-  --sx-type:    #c6cccd;
+  --text:    var(--silver);
+  --bright:  var(--silver);  /* headings differ by weight/size, not hue */
+  --dim:     var(--silver);
+  --muted:   var(--silver);
+  --accent:  var(--crimson);
+  --accent-ink: var(--silver);  /* silver text on crimson blocks */
+
+  /* syntax — silver by default, crimson for comments + keywords */
+  --sx-comment: var(--crimson);
+  --sx-keyword: var(--crimson);
+  --sx-string:  var(--silver);
+  --sx-number:  var(--silver);
+  --sx-func:    var(--silver);
+  --sx-type:    var(--silver);
 
   /* IBM Plex Mono covers the full Azerbaijani alphabet (Ə ə Ğ ğ I ı İ Ş ş …) */
   --mono:    "IBM Plex Mono", ui-monospace, Consolas, monospace;
@@ -198,7 +205,7 @@ main { padding: 1.75rem 1.75rem 0.5rem; }
 
 .index li + li { border-top: 2px solid var(--line-dim); }
 
-.index li:hover { background: #0b0b0b; }
+.index li:hover { box-shadow: inset 4px 0 0 var(--accent); }
 
 .index-no {
   font-size: 0.95rem;
