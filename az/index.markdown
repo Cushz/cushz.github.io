@@ -5,10 +5,11 @@ permalink: /az/
 alt_url: /
 ---
 
-Vulnerability researcher və reverse engineer. Exploit development, binary
-exploitation və Windows internals üzərində işləyirəm — kernel driver və
-malware texnikalarından IoT və firmware-ə qədər.
+İnternetdəki şəxsi məkanıma xoş gəlmisiniz. Burada əsasən nə ilə məşğul
+olduğumu blog formatında paylaşıram — əsas diqqət reverse engineering
+desktop applications, kernel driver və firmware-lərə yönəlib, məqsəd isə
+AI onu tamamilə ələ keçirməmişdən əvvəl vulnerability tapmaqdır. Həmçinin
+malware development üzrə bəzi işlər görürəm.
 
-Aşağıda yazılarımdan və araşdırmalarımdan bir seçim var. Həmçinin məni
-[GitHub](https://github.com/Cushz) və [Medium](https://medium.com/@Cushz)
-üzərində tapa bilərsiniz.
+Aşağıda write-up və araşdırma bloglarımdan seçimim var. Ümid edirəm,
+zövq alarsınız.

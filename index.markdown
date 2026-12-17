@@ -5,9 +5,10 @@ permalink: /
 alt_url: /az/
 ---
 
-Vulnerability researcher and reverse engineer. I work on exploit
-development, binary exploitation and Windows internals — from kernel
-drivers and malware techniques to IoT and firmware.
+Welcome to my personal space on the internet. Here I basically share
+what I do, in a blog format — mainly focused on reverse engineering
+desktop applications, kernel drivers and firmware to find
+vulnerabilities before AI completely takes it over. Also doing some gigs
+in malware development.
 
-Below is a selection of my write-ups and research. You can also find me
-on [GitHub](https://github.com/Cushz) and [Medium](https://medium.com/@Cushz).
+Below is my selection of write-ups and research blogs. I hope you enjoy.
